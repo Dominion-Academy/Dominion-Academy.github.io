@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://dominion-academy.github.io/System-One-Models/sitemap-index.xml
 Sitemap: https://dominion-academy.github.io/RAG-Complete-Guide/sitemap-index.xml
